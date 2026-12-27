@@ -1,0 +1,5 @@
+Version 0.5
+- Acht Autos komplett neu gebaut, nach den echten Vorbildern: Karosserie, Lichter, Kühler, Heck, Felgen, Innenraum
+- Brise GT RS mit neuer Front und neuem Heck: Leuchtband, Gitterdeckel, Diffusor, Doppelrohr in der Mitte
+- Breitbau für alle acht Autos neu geformt
+- Dunklere Scheiben und echtes Rotglas an den Rücklichtern
