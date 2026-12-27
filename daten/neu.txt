@@ -1,5 +1,5 @@
-Version 0.6
-- Alle sieben anderen Autos mit neuem Heck wie bei den echten: Rückleuchten, Kennzeichenmulde, Auslässe, Auspuff, Schriftzug
-- Breitbau neu angepasst
-- Bremslichter sitzen jetzt in den neuen Leuchten
-- Das Spiel findet Updates jetzt auch selbst
+Version 0.7
+- Echte Kanten im Blech: Motorhauben und Seiten von sechs Autos
+- Isarwerk S5 mit neuem Kühlergrill und größeren Scheinwerfern
+- Kräftigere Felgen am Ostwind R6 und Isarwerk C6
+- Geröll HX mit richtigem Schriftzug vorne
