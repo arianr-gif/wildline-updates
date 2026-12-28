@@ -1,12 +1,4 @@
-Version 0.10
-- Neuer Berg "Big Bike Pass": Hot Shots, Flowlink und Flying Gangster nach dem Bikepark Leogang, die Teäre Line nach Sölden und Darkfest mit Sprüngen über 60 Meter
-- Mittelstation mit zwei Liftabschnitten, dazu Sessellift und Schlepplifte
-- Asphaltstraße und Parkplatz an den Liften, oben ebene Flächen mit Wegen zu allen Strecken
-- Acht neue Bikes, Federung arbeitet sichtbar, weniger Schräglage, Sattel beim Fahren unten
-- Echte Anlieger statt scharfer Kurven
-- Breitere Straßenkurven, mehr Leitplanken, 20 Tankstellen
-- Häuser mit Fensterbänken, Rahmen und Räumen hinter den Scheiben, Läden zum Reinschauen
-- Berge mit echtem Fels und Gras, auch von nahem und vom Lift aus
-- Läuft deutlich flüssiger: Entferntes wird vereinfacht gezeigt
-- Nach einem Unfall stehen Auto, Anhänger und Bike vor der Klinik
-- Figur bleibt im Lift sitzen, leisere Schritte beim Laufen
+Version 0.11
+- Häuser überarbeitet: echte Fensterbänke, Rahmen und Regenrohre, die in 0.10 noch gefehlt haben
+- Putz und Stein mit Struktur, Regenspuren und Schmutz am Sockel
+- Alle Straßenlaternen sind jetzt vollständig zu sehen
