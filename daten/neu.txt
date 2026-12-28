@@ -1,5 +1,7 @@
-Version 0.14
-- Wohnhäuser mit Dachrinnen, gewölbten Ziegeln, Vordächern, Beeten und echten Hecken
-- In die Fenster von Holzhäusern und Dachgauben kann man jetzt reinschauen
-- Altstadt mit richtigen Schaufenstern
-- Wiesen satter grün und natürlich fleckig, Putz und Dächer mit Wetterspuren
+Version 0.15
+- Konto mit Gamertag, Name, Geburtsdatum und Passwort, das gleiche auf PC und Handy
+- Spielstand in der Cloud: auf jedem Gerät weiterspielen
+- Wurde auf zwei Geräten verschieden gespielt, suchst du aus, welcher Stand gilt
+- Freunde finden dich über deinen Gamertag
+- Schlimme Namen sind gesperrt, auch mit Zahlen und Sonderzeichen geschrieben
+- Ohne Konto spielen geht weiterhin
