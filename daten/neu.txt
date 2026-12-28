@@ -1,5 +1,11 @@
-Version 0.8
-- Alle acht Autos mit richtigen Innenräumen: Lenkrad, Tacho, Navi und Uhr funktionieren
-- Schärfere Kanten an Seiten, Hauben, Radläufen und Stoßstangen
-- Neue Tiefgarage mit Rampe, Aufzug und eigenem Raum pro Spieler
-- Fahrradträger und Anhänger federn mit
+Version 0.9
+- Neue Stadt: Straßenzüge wie in New York, Würzburg, Schweinfurt und Drenas, fast doppelt so viele Gebäude und eine Ringstraße
+- Zwei neue Kleinstädte: Pristova und Alexandros
+- Acht neue Autos, zwei je Marke: Torro, Geröll, Rosso und Prairie
+- Vier Spoiler für jedes Auto, umgebaute Autos stehen sofort fertig da
+- 20 neue Läden und Autohäuser, viele im Erdgeschoss von Hochhäusern
+- Tuning-Garagen mit Einfahrt: einfach auf die Hebebühne fahren
+- Wohnblöcke mit Aufzug und Wohnungen in jeder Preislage
+- Mehr Fußgänger und mehr Verkehr
+- Fahrrad sitzt fest auf dem Träger und federt mit dem Auto mit
+- Testnummern im Handy: 555 0148 für 1.000.000 €, 555 0149 für unendlich Tank (nochmal anrufen = aus)
