@@ -1,7 +1,7 @@
-Version 0.15
-- Konto mit Gamertag, Name, Geburtsdatum und Passwort, das gleiche auf PC und Handy
-- Spielstand in der Cloud: auf jedem Gerät weiterspielen
-- Wurde auf zwei Geräten verschieden gespielt, suchst du aus, welcher Stand gilt
-- Freunde finden dich über deinen Gamertag
-- Schlimme Namen sind gesperrt, auch mit Zahlen und Sonderzeichen geschrieben
-- Ohne Konto spielen geht weiterhin
+Version 0.16
+- Bikestrecken nach Art sortiert: Flowline, Jumpline, Slopestyle, Enduro und Downhill
+- Zu jeder Strecke Schwierigkeit, Länge, Höhenmeter und Sprünge, dazu die Route zum passenden Lift
+- Zu finden auf der Karte und am Handy unter Trails
+- Zwei neue Slopestyle-Kurse mit eigenem Sessellift und Parkplatz: Adler und Zirben
+- Zwei neue Aufträge auf den Slopestyle-Kursen
+- Ich-Sicht im Auto: Innenraum, Lenkrad und Blick bewegen sich jetzt zusammen, die Displays bleiben beim Bremsen an
