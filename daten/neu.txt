@@ -1,5 +1,5 @@
-Version 0.7
-- Echte Kanten im Blech: Motorhauben und Seiten von sechs Autos
-- Isarwerk S5 mit neuem Kühlergrill und größeren Scheinwerfern
-- Kräftigere Felgen am Ostwind R6 und Isarwerk C6
-- Geröll HX mit richtigem Schriftzug vorne
+Version 0.8
+- Alle acht Autos mit richtigen Innenräumen: Lenkrad, Tacho, Navi und Uhr funktionieren
+- Schärfere Kanten an Seiten, Hauben, Radläufen und Stoßstangen
+- Neue Tiefgarage mit Rampe, Aufzug und eigenem Raum pro Spieler
+- Fahrradträger und Anhänger federn mit
