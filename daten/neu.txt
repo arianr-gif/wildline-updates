@@ -1,7 +1,8 @@
-Version 0.17
-- Leute ansprechen: hingehen, Taste drücken, Antwort auswählen. Jede Person hat Namen, Beruf und eigene Laune
-- Leute erklären dir den Weg, geben Tipps und haben manchmal einen kleinen Auftrag gegen Geld
-- Mehr Fußgänger: sie stehen herum, quatschen zu zweit, telefonieren oder schauen aufs Handy, mit viel mehr Kleidung
-- Läden in der Stadt haben eigene Innenräume passend zum Schild: Bäcker, Friseur, Restaurant, Waschsalon, Fitness, Blumen, Kleidung, Technik
-- Stadtlicht wärmer und farbiger
-- Kein Gras mehr auf den Gehwegen
+Version 0.18
+- Straßen: alle Landstraßen neu trassiert. Keine Stufen und Dellen mehr, weiche Kuppen, saubere Kurven und Kanten
+- Kein Gras mehr auf der Straße: der Asphalt geht jetzt überall über die volle Breite bis unter den Schotterrand
+- Stadt, Dörfer, Strecken und Parkplätze sind voll mit Leuten, dazu mehr Verkehr und mehr geparkte Autos
+- Leute und Autos in der Ferne sind einfache Modelle und werden aus der Nähe zu vollen Figuren, neue tauchen nur noch verdeckt oder weit weg auf
+- Hohe Berge waren oben abgeschnitten, deshalb hing die Hot Shots in der Luft. Behoben
+- Alle Liftparkplätze sind jetzt eben
+- Bergab und bei Tempo steht die Figur auf den Pedalen. Whips und Tricks laufen langsamer und weicher
