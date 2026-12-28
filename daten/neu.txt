@@ -1,4 +1,7 @@
-Version 0.11
-- Häuser überarbeitet: echte Fensterbänke, Rahmen und Regenrohre, die in 0.10 noch gefehlt haben
-- Putz und Stein mit Struktur, Regenspuren und Schmutz am Sockel
-- Alle Straßenlaternen sind jetzt vollständig zu sehen
+Version 0.12
+- Bike-Konfigurator: Gabel, Dämpfer, Bremsen, Scheiben, Antrieb, Laufräder und Reifen einzeln wählen, 50 Teile
+- Jedes Teil wirkt beim Fahren: Federweg, Dämpfung, Gewicht, Bremskraft. Bremsen können überhitzen
+- Acht Läden nur für Bike-Marken, jeder mit eigener Auswahl
+- E-Bikes lenken träger ein, der Nachrüstmotor wiegt mehr und schiebt richtig an
+- Fahrzeuge und Kleidung stehen beim Kaufen jetzt im Laden und nicht mehr in deiner Garage
+- Alte Bike-Teile wurden erstattet, das Geld ist auf deinem Konto
