@@ -1,11 +1,12 @@
-Version 0.9
-- Neue Stadt: Straßenzüge wie in New York, Würzburg, Schweinfurt und Drenas, fast doppelt so viele Gebäude und eine Ringstraße
-- Zwei neue Kleinstädte: Pristova und Alexandros
-- Acht neue Autos, zwei je Marke: Torro, Geröll, Rosso und Prairie
-- Vier Spoiler für jedes Auto, umgebaute Autos stehen sofort fertig da
-- 20 neue Läden und Autohäuser, viele im Erdgeschoss von Hochhäusern
-- Tuning-Garagen mit Einfahrt: einfach auf die Hebebühne fahren
-- Wohnblöcke mit Aufzug und Wohnungen in jeder Preislage
-- Mehr Fußgänger und mehr Verkehr
-- Fahrrad sitzt fest auf dem Träger und federt mit dem Auto mit
-- Testnummern im Handy: 555 0148 für 1.000.000 €, 555 0149 für unendlich Tank (nochmal anrufen = aus)
+Version 0.10
+- Neuer Berg "Big Bike Pass": Hot Shots, Flowlink und Flying Gangster nach dem Bikepark Leogang, die Teäre Line nach Sölden und Darkfest mit Sprüngen über 60 Meter
+- Mittelstation mit zwei Liftabschnitten, dazu Sessellift und Schlepplifte
+- Asphaltstraße und Parkplatz an den Liften, oben ebene Flächen mit Wegen zu allen Strecken
+- Acht neue Bikes, Federung arbeitet sichtbar, weniger Schräglage, Sattel beim Fahren unten
+- Echte Anlieger statt scharfer Kurven
+- Breitere Straßenkurven, mehr Leitplanken, 20 Tankstellen
+- Häuser mit Fensterbänken, Rahmen und Räumen hinter den Scheiben, Läden zum Reinschauen
+- Berge mit echtem Fels und Gras, auch von nahem und vom Lift aus
+- Läuft deutlich flüssiger: Entferntes wird vereinfacht gezeigt
+- Nach einem Unfall stehen Auto, Anhänger und Bike vor der Klinik
+- Figur bleibt im Lift sitzen, leisere Schritte beim Laufen
