@@ -1,8 +1,10 @@
-Version 0.19
-- Fahrrad komplett überarbeitet
-- Rampen mit sauberer Absprungkante: das Rad hebt erst an der Kante ab
-- Neuer Trailboden mit Lehm, Felsplatten, Fahrspur, Steinen und Pfützen, Farn und Blumen bis an den Rand
-- Ich-Sicht neu: Carbonlenker, Vorbau mit Schrauben, blaue Gabelknöpfe, ruhiger Blick, Erde und Laub fliegen hoch
-- Hot Shots länger und im Wald, Trails breiter
-- Darkfest neu auf eigenem Hang mit eigenem Sessellift
-- Fette Jumpline am Hirschkopf, Adlerkopf, Zirben, Rauhkopf und Sandkogel
+Version 0.20
+- Ski komplett überarbeitet
+- Alle Pisten neu geglättet, keine plötzlichen Abbrüche mehr
+- Neuer Snowpark: 700 m langer, breiter Hang mit drei Lines nebeneinander und eigenem Sessellift
+- Riesenline mit vier Schanzen bis 32 m, dazu eine mittlere Line und eine Line nur mit Rails und Boxen
+- Fette Jumplines an der Karspitze, am Weißenstein und am Eiswerk
+- Schneeschanzen mit sauberer Kante, Walzrillen und blauen Linien
+- Neue Ski mit Bindung, Stoppern und Skischuhen, neue Stöcke
+- Zuschauer und Skifahrer tragen Winterkleidung
+- Helm sitzt auch nach dem Wechsel aus der Ich-Sicht richtig
