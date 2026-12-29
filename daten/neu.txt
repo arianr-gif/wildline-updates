@@ -1,10 +1,8 @@
-Version 0.20
-- Ski komplett überarbeitet
-- Alle Pisten neu geglättet, keine plötzlichen Abbrüche mehr
-- Neuer Snowpark: 700 m langer, breiter Hang mit drei Lines nebeneinander und eigenem Sessellift
-- Riesenline mit vier Schanzen bis 32 m, dazu eine mittlere Line und eine Line nur mit Rails und Boxen
-- Fette Jumplines an der Karspitze, am Weißenstein und am Eiswerk
-- Schneeschanzen mit sauberer Kante, Walzrillen und blauen Linien
-- Neue Ski mit Bindung, Stoppern und Skischuhen, neue Stöcke
-- Zuschauer und Skifahrer tragen Winterkleidung
-- Helm sitzt auch nach dem Wechsel aus der Ich-Sicht richtig
+Version 0.21
+- Snowboard komplett neu gebaut: Deckbild, Stahlkanten, Schriftzug auf dem Belag
+- Bindungen mit Grundplatte, Hochlehne, Riemen und Ratschen
+- Snowboardboots, die nur beim Fahren zu sehen sind
+- Füße stehen jetzt genau im Winkel der Bindung
+- Etwas tiefere, lockerere Haltung auf dem Board
+- Das Board versinkt nicht mehr im Schnee
+- Jacken und Hoodies fallen am Saum locker über die Hose
