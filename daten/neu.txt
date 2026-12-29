@@ -1,7 +1,4 @@
-Version 0.27
-- Häuser mit vielen Kleinteilen: Balkonblumen, Briefkästen, Laternen, Bänke, Fahrräder, Grill, Gartentisch, Wäscheleine, Holzstapel, Dachfenster und Solarplatten
-- Die Fenster blenden in der Sonne nicht mehr
-- Flughafen überarbeitet: neue Hallen, Linienflieger mit Cockpit und Fahrwerk, Terminal mit Anzeigetafel und Licht bei Nacht
-- Dein Flugzeug steht jetzt mit den Rädern auf dem Boden
-- Leute tragen Mützen, Hüte, Brillen, Kopfhörer, Schals, Taschen und Rucksäcke
-- Neue Zelte und aufblasbare Zielbögen an den Strecken
+Version 0.28
+- Im Bikepark und im Wald läuft das Spiel deutlich flüssiger: Bäume hinter dir werden nicht mehr mitgezeichnet
+- Boden, Gras und Wald werden sparsamer berechnet, sehen aber gleich aus
+- Die Bergstation am Snowpark steht jetzt eben im Schnee
