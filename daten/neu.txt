@@ -1,4 +1,3 @@
-Version 0.40
-- Strand neu: Schirme und Liegen in Reihen, Handtücher, Strandkörbe, Rettungstürme, Volleyball, Kioske, Bohlenwege, Leute
-- Sand mit Fußspuren, Windrippen, nassem Rand, Tang und Muscheln
-- Segelboote und Fischerboote auf dem Meer
+Version 0.41
+- Neuer Uferpark hinter dem Strand: Wege, Blumenbeete, Bänke, Hecken, Baumgruppen
+- Spielplätze, Pavillons, Picknicktische und Tischtennis im Park
