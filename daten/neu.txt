@@ -1,4 +1,4 @@
-Version 0.28
-- Im Bikepark und im Wald läuft das Spiel deutlich flüssiger: Bäume hinter dir werden nicht mehr mitgezeichnet
-- Boden, Gras und Wald werden sparsamer berechnet, sehen aber gleich aus
-- Die Bergstation am Snowpark steht jetzt eben im Schnee
+Version 0.29
+- Weniger kurze Hänger in Stadt und Dörfern: Autos und Leute sind schon beim Laden fertig
+- Mehr Bilder pro Sekunde beim Blick auf die Berge
+- Ferne Wälder passen in der Farbe jetzt zu den nahen Bäumen
