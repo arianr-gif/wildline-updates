@@ -1,8 +1,7 @@
-Version 0.26
-- Neuer Skiberg "Wildspitze" gegenüber vom Big Bike Pass, mit eigener Gondel
-- Zwei neue Jumplines für Ski und Snowboard: "Wildjump" mit 7 Sprüngen und "Goliath" mit den 4 größten im Spiel
-- Dazu eine steile Wand und eine lange Abfahrt ins Tal
-- Alle Lifte neu: Stationen mit Umlenkscheibe, Leitstand und Drehkreuzen, Stützen mit Rollen, Leitern und Arbeitsbühnen
-- Neue Sessel und Schleppbügel
-- Jetski, Skateboard, Surfbrett und Flugzeug komplett neu gebaut, mit allen Kleinteilen
-- Das Gittermuster auf Schnee und Wiese ist weg
+Version 0.27
+- Häuser mit vielen Kleinteilen: Balkonblumen, Briefkästen, Laternen, Bänke, Fahrräder, Grill, Gartentisch, Wäscheleine, Holzstapel, Dachfenster und Solarplatten
+- Die Fenster blenden in der Sonne nicht mehr
+- Flughafen überarbeitet: neue Hallen, Linienflieger mit Cockpit und Fahrwerk, Terminal mit Anzeigetafel und Licht bei Nacht
+- Dein Flugzeug steht jetzt mit den Rädern auf dem Boden
+- Leute tragen Mützen, Hüte, Brillen, Kopfhörer, Schals, Taschen und Rucksäcke
+- Neue Zelte und aufblasbare Zielbögen an den Strecken
