@@ -1,5 +1,8 @@
-Version 0.33
-- Alle 20 Autos mit viel mehr echten Teilen: Reifen mit Schrift und Profil, richtige Scheibenwischer, Blinker im Spiegel, Heizdrähte, Sensoren, Haifischflosse, Umweltplakette
-- Räder von Autos in der Ferne sind nicht mehr rot, hinter den Vorderfelgen steckt kein schwarzer Klotz mehr
-- Motocross-Strecken mit tiefen Spurrillen, Eggenrillen, Brocken und feuchtem Boden
-- Parkplatzschild am Lift ist nicht mehr spiegelverkehrt
+Version 0.34
+- Dorfplätze mit Kopfsteinpflaster, Granitrand und neuem Brunnen
+- Straßen im Schnee haben Schneematsch am Rand statt eines grünen Streifens
+- Raue Trails im Wald haben Wurzelteppiche, der Boden ist brauner und weniger orange
+- Haustüren stecken nicht mehr im Hang, wo es abfällt führen Stufen mit Geländer hinunter
+- Saubere Kante am schwarzen Dach bei fünf Autos
+- Kirchen mit bunten Bleiglasfenstern, Strebepfeilern und richtigem Portal
+- Trails im Schnee haben verschneite Ränder
