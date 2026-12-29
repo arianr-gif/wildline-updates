@@ -1,4 +1,9 @@
-Version 0.29
-- Weniger kurze Hänger in Stadt und Dörfern: Autos und Leute sind schon beim Laden fertig
-- Mehr Bilder pro Sekunde beim Blick auf die Berge
-- Ferne Wälder passen in der Farbe jetzt zu den nahen Bäumen
+Version 0.30
+- Haustüren gibt es jetzt in vier Bauarten, mit Glas, Beschlägen und Griffen
+- Klappläden haben echte Lamellen
+- Wohnblöcke haben Eingänge mit Glastür, Klingeln, Briefkästen und Hausnummer, dazu richtige Treppenhausfenster
+- Neues Schild und neue Schrift am Gasthof
+- Kein Gras mehr auf Stufen und direkt vor der Haustür
+- Büsche vor den Häusern sind rund statt eckig
+- Ferne Felswände zeigen Schichten und Brüche
+- Laub der Bäume in ruhigeren Farben
