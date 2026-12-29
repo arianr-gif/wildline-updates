@@ -1,6 +1,8 @@
-Version 0.25
-- Bike-Steuerung nach dem Vorbild von Mavrix: linker Stick lenkt und arbeitet am Lenker, rechter Stick ist der Körper, Vorder- und Hinterbremse getrennt
-- Whips vorspannen: vor der Kante rechten Stick nach unten und zur Seite halten, je länger, desto weiter geht der Whip
-- Bunny Hop, Manual, Stoppie und Pumpen laufen jetzt über die Sticks, Tastatur geht weiter wie gewohnt
-- Darkfest komplett neu: steile Anfahrt, zwei Lines nebeneinander, die 110 und die 90, Step-up mit Hüften und große Lücken
-- Die Hilfe zeigt alle Tasten vom Bike
+Version 0.26
+- Neuer Skiberg "Wildspitze" gegenüber vom Big Bike Pass, mit eigener Gondel
+- Zwei neue Jumplines für Ski und Snowboard: "Wildjump" mit 7 Sprüngen und "Goliath" mit den 4 größten im Spiel
+- Dazu eine steile Wand und eine lange Abfahrt ins Tal
+- Alle Lifte neu: Stationen mit Umlenkscheibe, Leitstand und Drehkreuzen, Stützen mit Rollen, Leitern und Arbeitsbühnen
+- Neue Sessel und Schleppbügel
+- Jetski, Skateboard, Surfbrett und Flugzeug komplett neu gebaut, mit allen Kleinteilen
+- Das Gittermuster auf Schnee und Wiese ist weg
