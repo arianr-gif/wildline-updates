@@ -1,10 +1,8 @@
-Version 0.38
-- Weiden mit Kühen, Holzzäunen und Tränken, Felder mit Heuballen
-- Strommasten mit Kabeln, Hochsitze und Marterl am Wegrand
-- Felder im Tal mit unterschiedlichen Farben
-- Vogelschwärme über Tal und Stadt, Greifvögel kreisen an den Bergen
-- Ferne Straßen leuchten nicht mehr weiß
-- Stufe Schnell: kein grauer Streifen mehr neben der Straße, Schneebäume natürlicher
-- Stadt auf Stufe Mittel und Schnell: Reifen und Lack spiegeln nicht mehr weiß
-- Kein weißer Schleier mehr an Straßeneinmündungen, keine Hecken mehr auf der Fahrbahn
-- Bürohäuser haben auch an den Seiten Fenster
+Version 0.39
+- Laubbäume neu: einzelne Blätter, luftige Krone, richtige Äste
+- Verglaste Balkone mit echtem Glas
+- Stufe Schnell: ferne Berge verschwinden weich im Dunst
+- Alleen: an vielen Landstraßen stehen jetzt Bäume links und rechts der Fahrbahn
+- Städte: Flachdächer mit Kies, Dachbahnen und Platten, Rohren und Dachfenstern statt blanker Fläche
+- Baumgruppen am Rand der Orte
+- Behoben: Straßen glänzten von oben gegen die Sonne sandgelb, Farn wuchs mitten auf Wiesen
