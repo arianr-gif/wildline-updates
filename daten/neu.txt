@@ -1,5 +1,7 @@
-Version 0.22
-- Leitplanken halten jetzt: Autos, Motorräder, Anhänger und Leute kommen nicht mehr durch
-- Das Auto rutscht an der Leitplanke entlang, mit Funken und Schaden je nach Aufprall
-- Neue Leitplanken aus Stahl mit Pfosten und Reflektoren
-- Keine Leitplanke steht mehr auf der Fahrbahn, in Einmündungen oder vor Häusern
+Version 0.23
+- Echte Lande-Physik in jeder Sportart: schief, quer oder rückwärts aufkommen geht jetzt. Der Reifen rutscht, das Bike zieht sich gerade, und erst wenn es zu viel ist, liegst du
+- Rückwärts landen: du rollst rückwärts weiter, schaust über die Schulter und holst das Bike mit Lenken wieder herum
+- Zu weit hinten landen endet im Manual, zu weit vorn auf dem Vorderrad
+- Mehr Grip in Anliegern und Mulden, weniger über Kuppen. Drücken in der Mulde bringt Schwung
+- Alle Bikes neu im Detail: Kette Glied für Glied (läuft beim Treten mit), Kassette, Schaltwerk, Vierkolben-Bremsen, Scheiben, Naben, Kurbeln, Hebel, Leitungen, Schrauben
+- Dichter Wald im Bikepark läuft flüssiger
