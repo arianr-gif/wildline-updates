@@ -1,8 +1,5 @@
-Version 0.21
-- Snowboard komplett neu gebaut: Deckbild, Stahlkanten, Schriftzug auf dem Belag
-- Bindungen mit Grundplatte, Hochlehne, Riemen und Ratschen
-- Snowboardboots, die nur beim Fahren zu sehen sind
-- Füße stehen jetzt genau im Winkel der Bindung
-- Etwas tiefere, lockerere Haltung auf dem Board
-- Das Board versinkt nicht mehr im Schnee
-- Jacken und Hoodies fallen am Saum locker über die Hose
+Version 0.22
+- Leitplanken halten jetzt: Autos, Motorräder, Anhänger und Leute kommen nicht mehr durch
+- Das Auto rutscht an der Leitplanke entlang, mit Funken und Schaden je nach Aufprall
+- Neue Leitplanken aus Stahl mit Pfosten und Reflektoren
+- Keine Leitplanke steht mehr auf der Fahrbahn, in Einmündungen oder vor Häusern
