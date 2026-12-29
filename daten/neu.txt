@@ -1,14 +1,10 @@
-Version 0.37
-- Autos halten fünfmal so viel aus. Nummer 555 0151 im Handy macht deine Autos unzerstörbar, nochmal anrufen schaltet es aus
-- Grafik auf allen Stufen überarbeitet: dichteres Gras, Wiesen und Waldboden mit Struktur, braunere Trails, kräftigere Farben. Mittel und Schnell sehen jetzt viel mehr nach Ultra aus
-- Gehwege aus einzelnen Platten, Straßen in der Stadt mit Rissen und Flecken
-- Ich-Sicht im Auto: keine Lichtsäulen mehr, die am Auto kleben, und nach Unfällen liegt kein Glas mehr über dem Armaturenbrett
-- Verbeulte Autos sehen richtig aus: vorher waren nach einem Crash die Materialien vertauscht
-- Scheinwerfer leuchten nachts richtig auf die Straße
-- Fehler behoben: Leute in der Stadt konnten nach längerem Spielen stehen bleiben
-- Dom, Residenz und Moschee haben jetzt richtige Fassaden mit Bögen, Säulen, Figuren und bunten Fenstern
-- Wellen brechen mit echtem Schaum statt mit einer weißen Fläche
-- Surfbrett, Wakeboard und Jetski ziehen eine Spur durchs Wasser
-- Der Jetski bleibt im Sand stecken und taucht nicht mehr durch Wellen
-- Rampen im Wakepark mit Rahmen, Schrauben und Beschriftung
-- Neue Rinde an den Laubbäumen, Steinrinnen in den Gassen, Gehwege nicht mehr so grell
+Version 0.38
+- Weiden mit Kühen, Holzzäunen und Tränken, Felder mit Heuballen
+- Strommasten mit Kabeln, Hochsitze und Marterl am Wegrand
+- Felder im Tal mit unterschiedlichen Farben
+- Vogelschwärme über Tal und Stadt, Greifvögel kreisen an den Bergen
+- Ferne Straßen leuchten nicht mehr weiß
+- Stufe Schnell: kein grauer Streifen mehr neben der Straße, Schneebäume natürlicher
+- Stadt auf Stufe Mittel und Schnell: Reifen und Lack spiegeln nicht mehr weiß
+- Kein weißer Schleier mehr an Straßeneinmündungen, keine Hecken mehr auf der Fahrbahn
+- Bürohäuser haben auch an den Seiten Fenster
