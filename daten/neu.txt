@@ -1,7 +1,8 @@
-Version 0.23
-- Echte Lande-Physik in jeder Sportart: schief, quer oder rückwärts aufkommen geht jetzt. Der Reifen rutscht, das Bike zieht sich gerade, und erst wenn es zu viel ist, liegst du
-- Rückwärts landen: du rollst rückwärts weiter, schaust über die Schulter und holst das Bike mit Lenken wieder herum
-- Zu weit hinten landen endet im Manual, zu weit vorn auf dem Vorderrad
-- Mehr Grip in Anliegern und Mulden, weniger über Kuppen. Drücken in der Mulde bringt Schwung
-- Alle Bikes neu im Detail: Kette Glied für Glied (läuft beim Treten mit), Kassette, Schaltwerk, Vierkolben-Bremsen, Scheiben, Naben, Kurbeln, Hebel, Leitungen, Schrauben
-- Dichter Wald im Bikepark läuft flüssiger
+Version 0.24
+- Autobahn: 4,7 km quer durch die Map, vier Spuren, Betonwand in der Mitte, Auffahrten, blaue Schilder und eigener schneller Verkehr.
+- Brücken: Autobahnbrücken auf Pfeilern, Stadtbrücken, Landstraßenbrücken und Holzbrücken auf den Trails. Du kannst drüber und drunter durch.
+- Drei Flüsse: ruhiges Wasser im Tal, Wildwasser am Berg, Kies und nasse Steine am Ufer.
+- Der Buckel am Stadtrand ist weg. Alle großen Straßen, Kreuzungen und Auffahrten sind neu geglättet.
+- Straßenränder laufen jetzt als Schotter ins Gras aus statt mit harter Kante.
+- Boden mit mehr Detail: Erdkrume, Kiesel, Moos auf Felsen, nasse Ufer und Glitzern im Schnee.
+- Leitplanken und Geländer auch auf allen Brücken.
