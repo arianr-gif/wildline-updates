@@ -1,8 +1,4 @@
-Version 0.39
-- Laubbäume neu: einzelne Blätter, luftige Krone, richtige Äste
-- Verglaste Balkone mit echtem Glas
-- Stufe Schnell: ferne Berge verschwinden weich im Dunst
-- Alleen: an vielen Landstraßen stehen jetzt Bäume links und rechts der Fahrbahn
-- Städte: Flachdächer mit Kies, Dachbahnen und Platten, Rohren und Dachfenstern statt blanker Fläche
-- Baumgruppen am Rand der Orte
-- Behoben: Straßen glänzten von oben gegen die Sonne sandgelb, Farn wuchs mitten auf Wiesen
+Version 0.40
+- Strand neu: Schirme und Liegen in Reihen, Handtücher, Strandkörbe, Rettungstürme, Volleyball, Kioske, Bohlenwege, Leute
+- Sand mit Fußspuren, Windrippen, nassem Rand, Tang und Muscheln
+- Segelboote und Fischerboote auf dem Meer
