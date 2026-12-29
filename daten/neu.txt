@@ -1,9 +1,4 @@
-Version 0.30
-- Haustüren gibt es jetzt in vier Bauarten, mit Glas, Beschlägen und Griffen
-- Klappläden haben echte Lamellen
-- Wohnblöcke haben Eingänge mit Glastür, Klingeln, Briefkästen und Hausnummer, dazu richtige Treppenhausfenster
-- Neues Schild und neue Schrift am Gasthof
-- Kein Gras mehr auf Stufen und direkt vor der Haustür
-- Büsche vor den Häusern sind rund statt eckig
-- Ferne Felswände zeigen Schichten und Brüche
-- Laub der Bäume in ruhigeren Farben
+Version 0.31
+- Stadthäuser haben unten jetzt echte Läden mit Schild und Markise oder einen Eingang mit Klingeln
+- Zimmer und Läden hinter den Scheiben wirken räumlicher, Vorhänge und Kleidung haben Falten
+- Stadl auf dem Land mit Toren, Heuluke, Seilzug und Holzstapel
