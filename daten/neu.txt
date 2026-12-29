@@ -1,5 +1,5 @@
-Version 0.32
-- Trails mit Bremswellen, tiefen Rinnen in den Anliegern und aufgeworfenem Lehm
-- Streckenbau an den Lines: Strohballen, Baumpolster, Stämme am Rand, Kurvenpfeile, Schaufeln, Schubkarren und Bänke
-- An steilen Stellen schaut keine Wiese mehr durch den Trail
-- Motorräder und E-Scooter mit viel mehr Teilen: Bremszangen, Leitungen, Kabel, Schalter und Schrauben
+Version 0.33
+- Alle 20 Autos mit viel mehr echten Teilen: Reifen mit Schrift und Profil, richtige Scheibenwischer, Blinker im Spiegel, Heizdrähte, Sensoren, Haifischflosse, Umweltplakette
+- Räder von Autos in der Ferne sind nicht mehr rot, hinter den Vorderfelgen steckt kein schwarzer Klotz mehr
+- Motocross-Strecken mit tiefen Spurrillen, Eggenrillen, Brocken und feuchtem Boden
+- Parkplatzschild am Lift ist nicht mehr spiegelverkehrt
