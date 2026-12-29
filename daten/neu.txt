@@ -1,4 +1,5 @@
-Version 0.31
-- Stadthäuser haben unten jetzt echte Läden mit Schild und Markise oder einen Eingang mit Klingeln
-- Zimmer und Läden hinter den Scheiben wirken räumlicher, Vorhänge und Kleidung haben Falten
-- Stadl auf dem Land mit Toren, Heuluke, Seilzug und Holzstapel
+Version 0.32
+- Trails mit Bremswellen, tiefen Rinnen in den Anliegern und aufgeworfenem Lehm
+- Streckenbau an den Lines: Strohballen, Baumpolster, Stämme am Rand, Kurvenpfeile, Schaufeln, Schubkarren und Bänke
+- An steilen Stellen schaut keine Wiese mehr durch den Trail
+- Motorräder und E-Scooter mit viel mehr Teilen: Bremszangen, Leitungen, Kabel, Schalter und Schrauben
