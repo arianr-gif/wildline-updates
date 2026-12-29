@@ -1,6 +1,8 @@
-Version 0.35
-- Fichten mit feineren Nadeln und sichtbaren Zweigen
-- Laubbäume mit Blättern, die wirklich am Zweig sitzen
-- Neue Felsbrocken an den Trails mit Rissen, Flechten und Moos
-- Ferne Berge sind unten bewachsen, die gerade Farbkante am Kartenrand ist weg
-- Behoben: grauer Schleier auf Bäumen, gezackte Schanzenkanten, weißer Streifen vor Schanzen
+Version 0.36
+- Tankstellen komplett neu: Zapfsäulen mit Anzeige, Schläuchen und Pistolen, Dach mit Licht, Shop, Werkstatt, Preismast, Ladesäulen, Luft und Staubsauger
+- Tankplätze liegen jetzt eben auf Höhe der Straße, mit richtiger Zufahrt
+- Hecken und Büsche mit einzelnen Blättern
+- Neue Baumrinde
+- Leuchtturm mit roten Streifen
+- Wurzeln am Trail sehen natürlicher aus
+- Neue Wiesenblumen: Margeriten, Hahnenfuß, Klee und Glockenblumen
