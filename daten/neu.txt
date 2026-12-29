@@ -1,8 +1,6 @@
-Version 0.24
-- Autobahn: 4,7 km quer durch die Map, vier Spuren, Betonwand in der Mitte, Auffahrten, blaue Schilder und eigener schneller Verkehr.
-- Brücken: Autobahnbrücken auf Pfeilern, Stadtbrücken, Landstraßenbrücken und Holzbrücken auf den Trails. Du kannst drüber und drunter durch.
-- Drei Flüsse: ruhiges Wasser im Tal, Wildwasser am Berg, Kies und nasse Steine am Ufer.
-- Der Buckel am Stadtrand ist weg. Alle großen Straßen, Kreuzungen und Auffahrten sind neu geglättet.
-- Straßenränder laufen jetzt als Schotter ins Gras aus statt mit harter Kante.
-- Boden mit mehr Detail: Erdkrume, Kiesel, Moos auf Felsen, nasse Ufer und Glitzern im Schnee.
-- Leitplanken und Geländer auch auf allen Brücken.
+Version 0.25
+- Bike-Steuerung nach dem Vorbild von Mavrix: linker Stick lenkt und arbeitet am Lenker, rechter Stick ist der Körper, Vorder- und Hinterbremse getrennt
+- Whips vorspannen: vor der Kante rechten Stick nach unten und zur Seite halten, je länger, desto weiter geht der Whip
+- Bunny Hop, Manual, Stoppie und Pumpen laufen jetzt über die Sticks, Tastatur geht weiter wie gewohnt
+- Darkfest komplett neu: steile Anfahrt, zwei Lines nebeneinander, die 110 und die 90, Step-up mit Hüften und große Lücken
+- Die Hilfe zeigt alle Tasten vom Bike
