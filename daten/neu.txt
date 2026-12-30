@@ -1,4 +1,7 @@
-Version 0.43 - Qualm, Himmel und Android
-- Weißer, dichter Reifenqualm beim Driften und bei Burnouts
-- Hohe Schleierwolken mit feinen Fasern
-- Die neuen Häuser laufen jetzt auch auf Android
+Version 0.44 - Wald, Gesichter, Strandgärten, Marktplatz
+- Wald und Schatten sind heller und lesbar, auf Bäumen im Gebirge liegt Schnee
+- Leute blinzeln, schauen dich an und bewegen den Mund beim Reden
+- Strandhäuser mit Gärten und Pools, ein voller Marktplatz, neue Hochhäuser und Läden
+- Kamera und Landungen fühlen sich ruhiger an, knapp verfehlte Landungen lassen sich retten
+- Weniger Ruckler beim Laden von Wald, Gras und Läden
+- Kein Gras mehr auf der Autobahn
