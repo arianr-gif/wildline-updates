@@ -1,3 +1,15 @@
-Version 0.41
-- Neuer Uferpark hinter dem Strand: Wege, Blumenbeete, Bänke, Hecken, Baumgruppen
-- Spielplätze, Pavillons, Picknicktische und Tischtennis im Park
+Version 0.42 - Movement und Grafik
+- Bike: Körper arbeitet mit, Federung, Kurven und Landungen neu
+- Motocross: Bein raus in der Kurve, Spurrillen, Sprünge und Landungen mit Gewicht
+- Ski und Snowboard: Kanten, Schwünge, Haltung und biegendes Brett neu
+- Skateboard, Scooter, Surfen, Wakeboard und Jetski mit neuem Fahrgefühl
+- Autos: neues Fahrverhalten mit Federung, Reifen und Gewichtsverlagerung
+- Laufen mit Gewicht, Fallschirm und Fliegen überarbeitet
+- Neuer Himmel mit echten Wolken, Abendlicht, Nacht und feinem Regen
+- Neues Meer mit brechenden Wellen, Schaum und klarem Wasser am Strand
+- Neuer Boden, Schnee mit Pistenrillen, Berge mit mehr Fels
+- Neue Bäume, Farne, Pilze und Unterholz
+- Stadt: Strandhäuser, Baustellen, Graffiti, alte Straßen, Leuchtschilder
+- Menschen: neue Kleidung, Schuhe, Frisuren, Hunde, Gruppen
+- Lack mit Kratzern, Dreck und Regentropfen, glühende Bremsen
+- Neuer Staub, Schneestaub, Rauch und Pfützen
